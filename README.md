@@ -2,6 +2,8 @@
 
 A walkable 3D model of SDA Market, the market across the road from IIT Delhi. You start at the IIT main gate, take the pedestrian subway under the road and come up beside the shops. It runs in the browser with no install.
 
+Made by [Vedant Somwanshi](https://github.com/vedantsomwanshi2712-stack), who directed the project and checked it against the real place. Claude wrote the code.
+
 **Live: [vedant-sdaworld.pages.dev](https://vedant-sdaworld.pages.dev)** (laptop or desktop, with a mouse and keyboard)
 
 ![The main court of the market, rendered by this project](docs/media/court.jpg)
