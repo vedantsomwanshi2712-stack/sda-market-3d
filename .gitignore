@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-single/
+.DS_Store
+*.mp4
+*.mov
+__pycache__/
+shots/

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>SDA World</title>
+<link rel="icon" href="data:,">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="tag"></div>
+<canvas id="map"></canvas>
+<div id="way" hidden><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 20 21 12 16.5 4 21Z"/></svg></i><b><span></span><small></small></b></div>
+<div id="hint"></div>
+<div id="stick" hidden><i></i></div>
+<button id="menu" hidden>Settings</button>
+<button id="swap" hidden>Switch view</button>
+<section id="panel">
+  <div class="card">
+    <h1>SDA World</h1>
+    <p id="intro">Start at the main gate, take the steps down, cross under the road and come up at the market. The layout is measured from photos, video and OpenStreetMap. It is a draft, and some parts are still guesses.</p>
+    <p id="by" style="font-size:13px;opacity:.85">Made by <a href="https://www.linkedin.com/in/vedant-somwanshi" target="_blank" rel="noopener" style="color:inherit">Vedant</a></p>
+    <p id="credit" style="font-size:11px;opacity:.7">Map data © OpenStreetMap contributors (ODbL). Lettering: Poppins, Oswald, Pacifico, Hind, Playfair Display, Yatra One, Mukta, Kalam, Caprasimo, Alfa Slab One, Berkshire Swash, Cinzel, Fredoka, Quicksand, Grenze Gotisch, League Spartan, Josefin Sans, Dancing Script, Caveat Brush, Marck Script, Young Serif, Passion One (SIL OFL 1.1) and Roboto Slab (Apache 2.0). Photo textures, sky, leaves and bark: Poly Haven (CC0). Walking character: Microsoft Rocketbox (MIT). Walking movement: Stride © 2026 jakey and Motion Lab © 2026 blendi (MIT), made by their authors from AI-generated video (Kling AI and Seedance).</p>
+    <p id="note" hidden></p>
+    <button id="go" disabled>Loading…</button>
+    <div id="trouble" hidden><b></b><pre></pre><button type="button" class="again">Try again</button> <button type="button" class="lighter">Lighter version</button></div>
+    <button type="button" id="detail"></button>
+    <script>
+      // Catches what goes wrong before the program itself is running, such as a browser too old to read it.
+      addEventListener('error', function (e) {
+        var go = document.getElementById('go'), t = e.target, file = t && (t.src || t.href);
+        if (!window.__sda && go.disabled && document.getElementById('trouble').hidden) go.textContent = 'Did not load: ' + (file ? 'the program could not be downloaded' : e.message) + '. Reload the page, or try Chrome.';
+      }, true);
+    </script>
+    <div class="cols">
+      <dl>
+        <dt>W A S D or arrows</dt><dd>Walk</dd><dt>Mouse</dt><dd>Look around</dd><dt>Shift</dt><dd>Run</dd><dt>V</dt><dd>Switch between first and third person</dd><dt>M</dt><dd>Show or hide the map</dd>
+        <dt>T</dt><dd>Switch between morning and golden evening</dd><dt>N</dt><dd>Mute</dd><dt>R</dt><dd>Go back to a safe spot</dd><dt>Esc</dt><dd>Settings</dd>
+      </dl>
+      <form id="set">
+        <label>Footsteps<input type="range" name="footsteps" min="0" max="1" step="0.05"></label>
+        <label>Surroundings<input type="range" name="surroundings" min="0" max="1" step="0.05"></label>
+        <label id="music">Music<input type="range" name="music" min="0" max="1" step="0.05"></label>
+        <label>Field of view<input type="range" name="fov" min="60" max="90" step="1"></label>
+        <label>Mouse speed<input type="range" name="look" min="0.3" max="2.5" step="0.05"></label>
+        <label class="tick"><input type="checkbox" name="third"> Third person (see yourself)</label>
+        <label class="tick"><input type="checkbox" name="bob"> Head movement while walking</label>
+        <label class="tick"><input type="checkbox" name="muted"> Mute all sound</label>
+      </form>
+    </div>
+    <p class="foot"><button id="bench" type="button">Run the speed test</button> <button id="costs" type="button">Find what is slow</button> <span>Made with three.js and meshoptimizer (MIT). Photo textures, skies and furniture: Poly Haven (CC0). People and crowd movement: Microsoft Rocketbox (MIT, © 2020 Microsoft Corporation, recoloured). Main character’s movement: Stride by jakey and Motion Lab by blendi (MIT), from AI-generated video (Kling AI and Seedance). Lettering: Arimo, Mukta, Yatra One, Kalam, Cinzel, Playfair Display and Kaushan Script (SIL OFL). Shop names and logos belong to their owners. Traffic, engine and horn recordings: Freesound (CC0). Other sounds were generated for this project.</span></p>
+  </div>
+</section>
+<section id="result" hidden><div class="card"><h1>Speed test</h1><pre></pre><button id="copy" type="button">Copy these numbers</button> <button id="shut" type="button">Close</button></div></section>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

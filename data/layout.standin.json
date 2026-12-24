@@ -1,0 +1,133 @@
+{
+  "id": "standin",
+  "label": "Stand-in layout",
+  "standin": true,
+  "bounds": [-46, -139, 46, 12.5],
+  "grounds": [
+    { "id": "campus-drive", "rect": [-30, 0, 30, 12], "y": 0, "surface": "asphalt" },
+    { "id": "forecourt", "rect": [-30, -26, 30, 0], "y": 0, "surface": "paving" },
+    { "id": "arrival", "rect": [-45, -82, 45, -56], "y": 0, "surface": "paving" },
+    { "id": "market-floor", "rect": [-45, -138, 45, -82], "y": 0, "surface": "asphalt" },
+    { "id": "plinth-a1", "rect": [-40, -84, -20, -81.5], "y": 0.3, "surface": "tile" },
+    { "id": "plinth-a2", "rect": [-16, -84, 4, -81.5], "y": 0.3, "surface": "tile" },
+    { "id": "plinth-b", "rect": [12, -84, 40, -81.5], "y": 0.3, "surface": "tile" }
+  ],
+  "patches": [
+    { "rect": [-7, -127, 13, -109], "surface": "paving" },
+    { "rect": [-20, -14, -13, -7], "surface": "leaves" },
+    { "rect": [13, -14, 20, -7], "surface": "leaves" },
+    { "rect": [-24, -72, -16, -64], "surface": "leaves" },
+    { "rect": [20, -72, 28, -64], "surface": "leaves" },
+    { "rect": [-4, -124, 2, -118], "surface": "leaves" }
+  ],
+  "stairs": [
+    { "id": "steps-iit", "top": [0, -12], "heading": 0, "width": 4, "topY": 0, "flights": [13, 13], "riser": 0.15, "tread": 0.35, "landing": 1.5, "surface": "concrete", "pit": true },
+    { "id": "steps-sda", "top": [8, -71.9], "heading": 180, "width": 4, "topY": 0, "flights": [13, 13], "riser": 0.15, "tread": 0.35, "landing": 1.5, "surface": "concrete", "pit": true },
+    { "id": "plinth-steps-a1", "top": [-30, -81.5], "heading": 180, "width": 20, "topY": 0.3, "flights": [2], "riser": 0.15, "tread": 0.35, "landing": 0, "surface": "concrete" },
+    { "id": "plinth-steps-a2", "top": [-6, -81.5], "heading": 180, "width": 20, "topY": 0.3, "flights": [2], "riser": 0.15, "tread": 0.35, "landing": 0, "surface": "concrete" },
+    { "id": "plinth-steps-b", "top": [23, -81.5], "heading": 180, "width": 22, "topY": 0.3, "flights": [2], "riser": 0.15, "tread": 0.35, "landing": 0, "surface": "concrete" }
+  ],
+  "ramps": [
+    { "id": "plinth-ramp-b", "top": [36, -81.5], "heading": 180, "width": 2, "length": 3.6, "topY": 0.3, "drop": 0.3, "surface": "concrete" }
+  ],
+  "passages": [
+    { "id": "underpass", "poly": [[-2, -21.9], [2, -21.9], [2, -46], [10, -46], [10, -62], [6, -62], [6, -50], [-2, -50]], "open": [0, 4], "y": -3.9, "height": 2.7, "surface": "tile",
+      "lamps": [[0, -24.5], [0, -30], [0, -35.5], [0, -41], [0, -47], [4, -48], [8, -49], [8, -54.5], [8, -60]] }
+  ],
+  "roads": [
+    { "id": "ring-road", "path": [[-260, -41], [260, -41]], "width": 30, "median": 2, "y": -0.15 }
+  ],
+  "gates": [ { "id": "main-gate", "at": [0, 0], "opening": 9, "height": 5.2 } ],
+  "walls": [
+    { "path": [[-7, 0], [-30, 0]], "height": 2.4, "colour": "brick" },
+    { "path": [[7, 0], [30, 0]], "height": 2.4, "colour": "brick" },
+    { "path": [[-30, -26], [-30, 12], [30, 12], [30, -26]], "height": 2.4, "colour": "brick" },
+    { "path": [[-45, -56], [-45, -138], [45, -138], [45, -56]], "height": 3, "colour": "plaster" }
+  ],
+  "fences": [
+    { "path": [[-30, -25.9], [30, -25.9]] },
+    { "path": [[-45, -56.1], [45, -56.1]] }
+  ],
+  "blocks": [
+    { "id": "a1", "rect": [-40, -100, -20, -84], "height": 10.2, "base": 0.3, "colour": "cream", "fronts": [2, 0, 1], "unit": 5 },
+    { "id": "a2", "rect": [-16, -100, 4, -84], "height": 10.2, "base": 0.3, "colour": "rose", "fronts": [2, 0, 1, 3], "unit": 4 },
+    { "id": "b", "rect": [12, -100, 40, -84], "height": 10.2, "base": 0.3, "colour": "sand", "fronts": [2, 0, 3], "unit": 4.7 },
+    { "id": "c", "rect": [-40, -128, -8, -108], "height": 10.2, "base": 0, "colour": "sand", "fronts": [2, 1, 0], "unit": 5.3 },
+    { "id": "d", "rect": [14, -128, 40, -108], "height": 10.2, "base": 0, "colour": "cream", "fronts": [2, 3, 0], "unit": 4.3 }
+  ],
+  "masses": [
+    { "rect": [-75, -96, -50, -60], "height": 12, "colour": "sand" },
+    { "rect": [-80, -140, -50, -102], "height": 14, "colour": "cream" },
+    { "rect": [50, -92, 78, -60], "height": 13, "colour": "rose" },
+    { "rect": [50, -140, 82, -98], "height": 11, "colour": "sand" },
+    { "rect": [-44, -165, -12, -145], "height": 14, "colour": "rose" },
+    { "rect": [-6, -168, 20, -146], "height": 12, "colour": "cream" },
+    { "rect": [26, -166, 50, -145], "height": 15, "colour": "sand" },
+    { "rect": [-30, 60, 40, 80], "height": 16, "colour": "brick" },
+    { "rect": [-130, -100, -90, -62], "height": 13, "colour": "cream" },
+    { "rect": [90, -100, 130, -62], "height": 15, "colour": "sand" }
+  ],
+  "trees": [
+    [-16.5, -10.5, 1.1], [16.5, -10.5, 1.0], [-25, -20, 0.9], [25, -20, 1.0], [-20, 7, 1.2], [20, 7, 1.1],
+    [-20, -68, 1.2], [24, -68, 1.1], [-36, -64, 0.9], [38, -64, 1.0], [-6, -64, 0.8], [-1, -121, 1.3], [7, -113, 0.8]
+  ],
+  "farTrees": [
+    [-42, -16, 1.4], [-52, -8, 1.3], [-62, -18, 1.5], [-75, -12, 1.4], [-90, -17, 1.6], [-108, -14, 1.5], [-128, -18, 1.6], [-150, -12, 1.7], [-175, -18, 1.8], [-200, -14, 1.8],
+    [42, -16, 1.4], [52, -8, 1.3], [62, -18, 1.5], [75, -12, 1.4], [90, -17, 1.6], [108, -14, 1.5], [128, -18, 1.6], [150, -12, 1.7], [175, -18, 1.8], [200, -14, 1.8],
+    [-145, -64, 1.6], [-165, -66, 1.7], [-190, -64, 1.8], [-215, -66, 1.8], [145, -64, 1.6], [165, -66, 1.7], [190, -64, 1.8], [215, -66, 1.8],
+    [-262, -26, 2.2], [-264, -36, 2.3], [-263, -46, 2.2], [-262, -56, 2.3], [262, -26, 2.2], [264, -36, 2.3], [263, -46, 2.2], [262, -56, 2.3],
+    [-38, 26, 1.5], [-24, 30, 1.4], [-10, 34, 1.5], [8, 32, 1.4], [22, 28, 1.5], [38, 25, 1.4]
+  ],
+  "props": [
+    { "kind": "table", "at": [4, -114] }, { "kind": "table", "at": [10, -118] }, { "kind": "table", "at": [4.5, -119.5] },
+    { "kind": "stall", "at": [9.5, -124.5] },
+    { "kind": "bench", "at": [-12, -66], "yaw": 90 }, { "kind": "bench", "at": [16, -66], "yaw": 90 }, { "kind": "bench", "at": [-10, -17] }, { "kind": "bench", "at": [10, -17] },
+    { "kind": "planter", "at": [-4.5, -76] }, { "kind": "planter", "at": [20, -76] }, { "kind": "planter", "at": [-28, -76] }
+  ],
+  "people": [
+    { "path": [[-34, -78], [-8, -78]], "speed": 1.2 },
+    { "path": [[14, -74], [40, -77.5]], "speed": 1.1 },
+    { "path": [[6, -86], [6, -106]], "speed": 1.25 },
+    { "path": [[10, -104], [-38, -104]], "speed": 1.15 },
+    { "path": [[-10, -4], [-10, -14]], "speed": 1.0 },
+    { "path": [[-1, -24], [-1, -45]], "speed": 1.2, "y": -3.9 },
+    { "path": [[1, -110], [1, -126]], "speed": 1.05 },
+    { "path": [[-18, -86], [-18, -98]], "speed": 1.1 }
+  ],
+  "sounds": [
+    { "type": "birds", "at": [-16.5, 6, -10.5] }, { "type": "birds", "at": [24, 6, -68] }, { "type": "birds", "at": [-20, 6, -68] }, { "type": "birds", "at": [-1, 6, -121] },
+    { "type": "breeze", "at": [16.5, 5, -10.5] }, { "type": "breeze", "at": [-20, 5, -68] }, { "type": "breeze", "at": [-1, 5, -121] },
+    { "type": "sign", "at": [-2, 3.2, -83.8] }, { "type": "sign", "at": [18, 3.2, -83.8] }
+  ],
+  "points": {
+    "gate": { "at": [0, 0, 5], "yaw": 0 },
+    "forecourt": { "at": [0, 0, -6], "yaw": 0 },
+    "steps-iit-top": { "at": [0, 0, -11], "yaw": 0 },
+    "passage": { "at": [0, -3.9, -30], "yaw": 0 },
+    "passage-turn": { "at": [8, -3.9, -48], "yaw": 0 },
+    "steps-sda-bottom": { "at": [8, -3.9, -61], "yaw": 0 },
+    "arrival": { "at": [8, 0, -74], "yaw": 0 },
+    "market-front": { "at": [-12, 0, -77], "yaw": 0 },
+    "main-lane": { "at": [8, 0, -92], "yaw": 0 },
+    "court": { "at": [-3, 0, -112], "yaw": 0 },
+    "back-lane": { "at": [0, 0, -133], "yaw": 180 }
+  },
+  "start": "gate",
+  "route": [[0, 5], [0, -11], [0, -22.5], [0, -48], [8, -48], [8, -61], [8, -73], [8, -96], [8, -105], [0, -110], [1, -116], [1, -132], [-20, -133]],
+  "views": {
+    "01-start": { "at": [0, 1.65, 6], "yaw": 0, "pitch": 2 },
+    "02-forecourt": { "at": [3, 1.65, -3], "yaw": 12, "pitch": -4 },
+    "03-steps-down": { "at": [0, 1.65, -10.8], "yaw": 0, "pitch": -24 },
+    "04-mid-flight": { "at": [0, -0.45, -17], "yaw": 0, "pitch": -12 },
+    "05-passage": { "at": [0, -2.25, -26], "yaw": 0, "pitch": 0 },
+    "06-turn": { "at": [-1, -2.25, -45.2], "yaw": 112, "pitch": 0 },
+    "07-steps-up": { "at": [8, -2.25, -58.5], "yaw": 0, "pitch": 16 },
+    "08-reveal": { "at": [8, 0.6, -69.8], "yaw": 0, "pitch": 6 },
+    "09-arrival": { "at": [8, 1.65, -73.5], "yaw": 22, "pitch": 3 },
+    "10-market-front": { "at": [-34, 1.65, -78], "yaw": 78, "pitch": 3 },
+    "11-main-lane": { "at": [8, 1.65, -86], "yaw": 0, "pitch": 2 },
+    "12-court": { "at": [-5, 1.65, -109.5], "yaw": 42, "pitch": 0 },
+    "13-look-back": { "at": [2, 1.65, -76], "yaw": 180, "pitch": 0 },
+    "14-overview": { "at": [58, 48, 18], "yaw": -42, "pitch": -27 }
+  }
+}
