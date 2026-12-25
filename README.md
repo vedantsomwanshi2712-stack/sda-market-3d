@@ -10,11 +10,38 @@ Made by [Vedant Somwanshi](https://github.com/vedantsomwanshi2712-stack), who di
 
 ![Walking through the market in third person](docs/media/walk.webp)
 
+| | |
+|---|---|
+| ![Cafe Sandoz court](docs/media/sandoz.jpg) | ![North side of the main court](docs/media/north-row.jpg) |
+| ![Pedestrian subway](docs/media/subway.jpg) | ![Inside Helter Skelter](docs/media/helter-skelter.jpg) |
+
+## What it is made with
+
+| Part | What was used |
+|---|---|
+| Engine | [three.js](https://threejs.org), TypeScript and [Vite](https://vite.dev). No game engine |
+| Code | Written by Claude, in Claude Code |
+| Shops, signs, gate, subway, street pieces | Modelled in code |
+| Surfaces and skies | [Poly Haven](https://polyhaven.com) photo textures (CC0), plus tiles drawn in code |
+| People | [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) avatars and animations (MIT), re-dressed in code |
+| Main character's walk and run | [Stride](https://patch.gg/jakey/stride) by jakey, with Motion Lab by blendi (MIT) |
+| Cars, bus, auto, bikes | Modelled in Python with [Blender](https://www.blender.org)'s `bpy` package |
+| Trees and plants | Grown in code, with leaves and bark from Poly Haven photos |
+| Traffic, engines, horns | Six [Freesound](https://freesound.org) recordings (CC0) |
+| Footsteps, birds, breeze, echo | Generated in code |
+| Sign lettering | Open typefaces, mostly SIL OFL |
+| Map | [OpenStreetMap](https://www.openstreetmap.org/copyright) building outlines and roads |
+| Mesh simplifying and light bake | [meshoptimizer](https://github.com/zeux/meshoptimizer) and [three-mesh-bvh](https://github.com/gkjohnson/three-mesh-bvh) |
+
+**[Every asset, with pictures and links to the originals →](docs/ASSETS.md)**
+
+![Crowd characters](docs/media/people.jpg)
+
 ## What is in it
 
 - The main gate, the subway, the market's courts and back lane, and the shopfronts with their real names, at measured positions.
 - One interior you can walk up to: Helter Skelter, a first-floor bar and restaurant.
-- 21 character models for the crowd, each in several colour sets, plus traffic that keeps left, parked vehicles and positional sound.
+- 21 character models for the crowd, most in several colour sets, plus traffic that keeps left, parked vehicles and positional sound.
 - First and third person, late morning and golden evening, a small map and an arrow that leads to the market.
 
 | Key | Action |
@@ -59,10 +86,10 @@ Useful address options: `?shot=10-sandoz-court` (fixed view), `?bench` (60-secon
 
 ## How it is built
 
-TypeScript, [three.js](https://threejs.org) and Vite. There is no game engine and no backend.
+It is a static website with no backend.
 
 - **Layout and looks are separate.** `data/layout.real.json` says where things stand. The code says what they look like. A second, invented layout (`layout.standin.json`) keeps the engine honest in the tests.
-- **Geometry is written in code.** Shops, ground, gate, subway, trees and vehicles are generated. Each detailed shopfront is one file in `src/market/shops`; [docs/adding-a-shop.md](docs/adding-a-shop.md) explains how to add one.
+- **Geometry is written in code.** Shops, ground, gate, subway, trees and vehicles are generated. Each detailed shopfront is a `Design` in `src/market/shops`; [docs/adding-a-shop.md](docs/adding-a-shop.md) explains how to add one.
 - **Graphics and collision share their shapes**, so what you see is what you bump into.
 - **Light is partly baked.** `tools/bake.ts` traces sky light, bounced sunlight and lamps for every shopfront offline. The sun's shadows are live.
 - **A robot tests the walking.** It drives the real movement code over every one-metre cell, in 8 directions, and fails if it gets stuck, falls or escapes: 5,204 cells in the real layout.
@@ -72,7 +99,7 @@ data/     layouts: where everything stands
 src/
   core/     settings, downloads, geometry, speed control
   world/    turns a layout into shapes and collision
-  market/   shopfront kit, one file per shop, baked light
+  market/   shopfront kit, the shops, baked light
   route/    gate, ground, subway
   rooms/    Helter Skelter's inside
   props/    trees and street pieces
@@ -119,9 +146,9 @@ On the same MacBook, fresh visits to the live site were ready in 7.7 to 9.7 s an
 
 ## Credits and rights
 
-Made by [Vedant](https://www.linkedin.com/in/vedant-somwanshi).
+Made by Vedant Somwanshi ([GitHub](https://github.com/vedantsomwanshi2712-stack), [LinkedIn](https://www.linkedin.com/in/vedant-somwanshi)).
 
-Models, textures, sounds and typefaces come from others under free licences. The full list with links is in [CREDITS.md](CREDITS.md), and the licence texts are in [public/licences](public/licences). Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
+Models, textures, sounds and typefaces come from others under free licences. [docs/ASSETS.md](docs/ASSETS.md) shows them with links, [CREDITS.md](CREDITS.md) lists every licence, and the licence texts are in [public/licences](public/licences). Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
 
 Shop names, logos and signs belong to their owners. They appear only to show the real place. This project is not affiliated with or endorsed by any of the shops, by IIT Delhi or by the market.
 
